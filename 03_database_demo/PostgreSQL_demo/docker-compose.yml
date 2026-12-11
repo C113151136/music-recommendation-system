@@ -1,0 +1,20 @@
+# docker-compose.yml
+name: music_databases
+services:
+  postgres:
+    # 書中使用 postgres:latest；latest 目前已是 18 版，資料目錄改為 /var/lib/postgresql，
+    # 和下方掛載路徑不相容，所以固定使用 17 版
+    image: postgres:17
+    container_name: song_db
+    environment:
+      POSTGRES_USER: username
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: music_database
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data
+      - ./init-scripts:/docker-entrypoint-initdb.d
+    ports:
+      - "5432:5432"
+
+volumes:
+  postgres_data:

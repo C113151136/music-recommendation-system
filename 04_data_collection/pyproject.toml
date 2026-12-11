@@ -1,0 +1,17 @@
+[project]
+name = "data-collection"
+version = "0.1.0"
+description = "Chapter 4：資料搜集、處理和管理"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dvc>=3.67.1",
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.0",
+    "psycopg2>=2.9.13",
+    "qdrant-client>=1.20.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "sqlmodel>=0.0.48",
+    "tables>=3.11.1",
+]

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# 環境變數（含密碼，不上傳）
+.env
+
+# 原始資料（體積大，不進 Git；需要版本控制的檔案改用 DVC）
+/data/
+dataset/
+
+# Docker 資料庫掛載資料夾
+postgres_data/
+qdrant_data/
+
+# MLflow / BentoML
+mlruns/
+mlartifacts/
+bentoml/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 工作日誌（只繳交，不上傳 GitHub）
+*工作日誌.md

@@ -1,0 +1,19 @@
+# docker-compose.yml
+name: qdrant_demo
+services:
+  qdrant:
+    # 書中使用 qdrant/qdrant:latest；固定版本，和 qdrant-client 1.20 對齊
+    image: qdrant/qdrant:v1.20.0
+    container_name: qdrant_db
+    # 書中使用 6333/6334；這台電腦的 Windows 會保留 6258~6357 port，
+    # 所以主機端改用 16333/16334（容器內仍是 6333/6334）
+    ports:
+      - "16333:6333"  # REST API 與 Web UI
+      - "16334:6334"  # gRPC
+    # 書中為 ./qdrant_data（bind mount）；Windows 資料夾經 WSL 轉接後 Qdrant 無法保證資料安全，
+    # 改用最外層宣告的具名 volume
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+volumes:
+  qdrant_data:

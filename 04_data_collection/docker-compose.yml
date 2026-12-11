@@ -1,0 +1,33 @@
+# docker-compose.yml
+# 把 PostgreSQL 和 Qdrant 合併成一個 Docker Compose（3.6）
+# 和書中的差異：映像固定版本、Qdrant 主機 port 改為 16333/16334、Qdrant 改用具名 volume
+# （原因見 PostgreSQL_demo、Qdrant_demo 的 docker-compose.yml 註解）
+name: music_app
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: postgres_db
+    restart: always
+    environment:
+      POSTGRES_USER: username
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: music_database
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.0
+    container_name: qdrant_db
+    restart: always
+    ports:
+      - "16333:6333"  # REST API 與 Web UI
+      - "16334:6334"  # gRPC
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+volumes:
+  postgres_data:
+  qdrant_data:
