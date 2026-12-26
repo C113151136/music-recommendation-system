@@ -18,6 +18,8 @@ qdrant_data/
 # MLflow / BentoML
 mlruns/
 mlartifacts/
+mlflow.db
+08_popularity_prediction/output.txt
 bentoml/
 
 # IDE / OS

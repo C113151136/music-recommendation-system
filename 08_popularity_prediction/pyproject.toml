@@ -1,0 +1,15 @@
+[project]
+name = "popularity-prediction"
+version = "0.1.0"
+description = "Chapter 8：音樂熱門度預測模型（MLflow Tracking、Signature、Registry）"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.45.8",
+    "ipykernel>=7.4.0",
+    "lightgbm>=4.7.0",
+    "mlflow>=3.19.0",
+    "pandas>=3.1.2",
+    "psycopg[binary]>=3.3.11",
+    "scikit-learn>=1.10.0",
+    "xgboost>=3.5.0",
+]
