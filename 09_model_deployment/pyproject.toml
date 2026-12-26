@@ -1,0 +1,12 @@
+[project]
+name = "model-deployment"
+version = "0.1.0"
+description = "Chapter 9：用 BentoML 部署 Chapter 8 的音樂熱門度模型"
+requires-python = ">=3.12"
+dependencies = [
+    "bentoml>=1.4.40",
+    "boto3>=1.45.8",
+    "mlflow==3.19.0",
+    "pandas>=3.1.2",
+    "scikit-learn==1.10.0",
+]

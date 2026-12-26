@@ -1,0 +1,12 @@
+# 啟動 BentoML 預測服務（映像由 bentoml build、bentoml containerize 產生）
+# 啟動：docker compose up -d　API：http://localhost:3000（Swagger UI 也在這個網址）
+#
+# 書上讓 BentoML 容器連到 MinIO，在容器裡從 MLflow 下載模型；
+# 這裡在本機執行 import_model.py 下載，bentoml build 會把模型一起打包進映像，
+# 所以服務執行時不需要連 MLflow 或 MinIO。
+services:
+  bentoml:
+    image: music_popularity_service:latest
+    container_name: bentoml_service
+    ports:
+      - "3000:3000"

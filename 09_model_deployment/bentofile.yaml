@@ -1,0 +1,9 @@
+# bentofile.yaml
+service: "bentoml_service.service:PredictionService" # 書上寫 service:PredictionService，但 service.py 放在 bentoml_service/ 裡
+description: "Predict service for MusicPopularityModel"
+include:
+  - "bentoml_service/*.py"
+python:
+  requirements_txt: "./requirements.txt"
+docker:
+  python_version: "3.12"

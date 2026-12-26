@@ -4,7 +4,7 @@
 規劃內容見 [docs/專題規劃書.md](docs/專題規劃書.md)，製作過程見 [工作日誌.md](工作日誌.md)。
 
 ## 技術
-uv · PostgreSQL · Qdrant · SQLModel · DVC · FastAPI · Streamlit · Docker · Render · Qdrant Cloud · MLflow · MinIO · （之後延伸）BentoML
+uv · PostgreSQL · Qdrant · SQLModel · DVC · FastAPI · Streamlit · Docker · Render · Qdrant Cloud · MLflow · MinIO · BentoML
 
 ## 環境需求
 | 工具 | 安裝方式 |
@@ -24,6 +24,7 @@ uv · PostgreSQL · Qdrant · SQLModel · DVC · FastAPI · Streamlit · Docker 
 | `06_frontend_ui/` | Ch6 Streamlit 網頁 |
 | `07_cloud_deploy/` | Ch7 雲端部署（Render、Qdrant Cloud、Streamlit Community Cloud） |
 | `08_popularity_prediction/` | Ch8 音樂熱門度預測模型（MLflow + PostgreSQL + MinIO） |
+| `09_model_deployment/` | Ch9 用 BentoML 部署熱門度模型（預測 API、Docker 映像） |
 
 ## 快速啟動
 資料下載與匯入步驟見 [04_data_collection/README.md](04_data_collection/README.md)，完成後依序開三個終端機：
