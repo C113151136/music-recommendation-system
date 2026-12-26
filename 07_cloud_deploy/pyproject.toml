@@ -1,0 +1,9 @@
+[project]
+name = "cloud-deploy"
+version = "0.1.0"
+description = "Chapter 7：雲端環境建立（Render、Qdrant Cloud、Streamlit Community Cloud）"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+]

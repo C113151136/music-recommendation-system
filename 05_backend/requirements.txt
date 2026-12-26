@@ -126,7 +126,7 @@ protobuf==7.36.2
     #   googleapis-common-protos
     #   opentelemetry-proto
     #   qdrant-client
-psycopg2==2.9.13
+psycopg2-binary==2.9.13
     # via backend
 pydantic==2.14.1
     # via

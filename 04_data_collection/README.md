@@ -37,7 +37,7 @@ docker compose up -d     # 若 03_database_demo 的服務正在執行，會被�
 2. 執行 `notebooks/process_spotify.ipynb` → 產生 `spotify_track_dataset_current.csv`（100,000 筆）與 `spotify_track_dataset_new.csv`（12,419 筆）
 
 ### 4.5 DVC
-DVC 遠端儲存設在 `資料庫/dvc_remote/`（和「期中專題」資料夾同一層，用相對路徑設定）。
+DVC 遠端儲存設在 `資料庫/Projects/dvc_remote/`（和「music-recommendation-system」資料夾同一層，用相對路徑設定）。
 
 ```bash
 uv run dvc pull                                  # 從遠端取得目前版本的資料
@@ -77,5 +77,5 @@ uv run dvc status -c --all-tags                  # 確認所有標籤的資料�
 | Spotify 資料來源 | Kaggle | Hugging Face（同作者、同內容） | Kaggle 需要登入 |
 | 代碼轉文字 | `replace()` | `map()` | pandas 3 對 `replace()` 改變型別會發出警告 |
 | 安裝 DVC | `pip install dvc` | `uv add dvc` | 專案統一用 uv 管理套件 |
-| DVC 初始化 | `dvc init` | `dvc init --subdir` | Git repo 在上一層（期中專題），DVC 放在子資料夾 |
+| DVC 初始化 | `dvc init` | `dvc init --subdir` | Git repo 在上一層（music-recommendation-system），DVC 放在子資料夾 |
 | v1.0 的 md5 | `ed0721…` | `0e8c94…` | 新版 pandas 寫出的 CSV 格式略有差異；筆數、欄位相同 |
